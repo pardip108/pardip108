@@ -11,7 +11,7 @@
 
 - 👯 I’m looking to collaborate on **open source contributor**
 
-- 👨‍💻 All of my projects are available at [https://portfoliomrpkdev.netlify.app/](https://portfoliomrpkdev.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://portfoliomrpkdev.netlify.app/](https://www.nayak.quest/)
 
 - 💬 Ask me about **react**
 
